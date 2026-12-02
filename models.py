@@ -236,7 +236,7 @@ MODELS = [
         "thinking": False,
         #"disable_thinking": "enable_thinking/bos_in_template", #this is not a thinking model
         "filename": "gemma-4-12b-it-Q4_K_M.gguf",
-        "comment": "Q4, 7.1GB, popular, emo summ, good joke, fast",
+        "comment": "Q4, 7.1GB, popular, emo summ, good joke, fast, good eval",
     },
     {
         "repo_id": "jica98/qwen3.5-4B-super-coder",
